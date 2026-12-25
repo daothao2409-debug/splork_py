@@ -1,5 +1,5 @@
 cd ~/Documents
-cat > diag.py <<'PYEOF'
+cat > splork_py.py <<'PYEOF'
 #!/usr/bin/env python3
 import ctypes, os
 
@@ -66,4 +66,4 @@ try:
 except OSError as e:
     print(f"  load failed: {e}")
 PYEOF
-python3 diag.py
+python3 splork_py.py
